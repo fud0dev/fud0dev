@@ -1,3 +1,4 @@
+```
 ┌──[ fud0@github ]──────────────────────────────────────────────────
 │
 │  $ neofetch
@@ -59,3 +60,6 @@
 └──────────────────────────────────────────────────────────────────
 
 fud0@github:~$ █
+```
+
+[portfolio](https://fud0dev-portfolio.vercel.app) · [fud0devv@gmail.com](mailto:fud0devv@gmail.com)
